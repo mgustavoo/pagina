@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.menu {
+    list-style: none;
+    background: #333;
+    padding: 10px;
+    display: flex;
+}
+
+.menu li {
+    margin-right: 15px;
+}
+
+/* combinador descendente */
+.menu li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* pseudo-classe */
+.menu li a:hover {
+    color: yellow;
+}
+
+.conteudo {
+    padding: 20px;
+}
